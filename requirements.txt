@@ -1,0 +1,2 @@
+# Minimal requirements for cf_pages_check.py
+# No external dependencies required, script uses Python standard library.

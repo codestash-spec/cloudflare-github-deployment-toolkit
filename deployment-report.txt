@@ -1,0 +1,28 @@
+=== Cloudflare Pages Deployment Diagnostics ===
+Project : my-portfolio-site
+Repository : org/my-portfolio-site
+Branch : main
+Custom domain : www.example.com
+
+✓ PASS: Project name - Project name is specified.
+✓ PASS: Repository path - Repository path is specified.
+✓ PASS: Branch name - Branch is set.
+✓ PASS: Branch convention - Using a standard deployment branch names.
+! WARNING: Domain type - Using www only; ensure apex redirect is configured.
+✓ PASS: Domain whitespace normalized - Custom domain evaluated as 'www.example.com'.
+! WARNING: Build command configured - Ensure Pages has a build command (e.g. npm run build, hugo, jekyll build).
+! WARNING: Output directory configured - Ensure Pages has an output directory (e.g. dist, build, public).
+! WARNING: GitHub org migration check - If repo moved orgs, re-auth Cloudflare GitHub app and check team permissions.
+! WARNING: Pages repository access - Confirm Cloudflare Pages access to org/repo is active in the Connected Accounts settings.
+
+--- Summary ---
+PASS: 5  WARNING: 5  FAIL: 0
+
+--- Recommendations ---
+1. No FAIL items; still review warnings.
+2. Verify GitHub App permissions, organization SSO, and team access controls.
+3. Cross-check branch protections, required checks, and pipeline release workflow.
+4. Validate DNS records, SSL certificate state, and redirect behavior for root/www.
+
+--- Operational Note ---
+This script does not call Cloudflare APIs. It is a local syntax and configuration review tool.
